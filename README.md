@@ -1,3 +1,5 @@
+<a href="https://github.com/kittymeow-coder/agentforge/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/kittymeow-coder/agentforge/actions/workflows/ci.yml/badge.svg"></a>
+
 <p align="center"><img src="assets/banner.svg" alt="AgentForge — Build. Validate. Reproduce." width="100%"></p>
 
 <p align="center">
