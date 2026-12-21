@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "project": "creative-workflow",
+  "tools": [
+    {"command": "git", "required": true},
+    {"command": "node", "required": false}
+  ],
+  "mcp": [
+    {"path": "configs/client.json", "format": "json", "servers": ["local-example"]},
+    {"path": "configs/client.toml", "format": "toml", "servers": ["remote-example"]}
+  ],
+  "skills": [
+    {"path": "skills/storyboard/SKILL.md", "name": "storyboard"}
+  ]
+}
